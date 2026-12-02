@@ -1,0 +1,1236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>777成电_成都电子竞技赛事与战队档案_电竞赛程与选手资料</title>
+<meta name="description" content="777成电是成都电子竞技爱好者的赛事与战队资料站，收录本地电竞赛程、战队与选手档案、赛果榜单、观赛指南与社区讨论，适合关注川渝电竞的观众与选手查阅。">
+<meta name="keywords" content="成都电竞赛程,川渝战队档案,电竞赛果榜单,线下观赛指南,选手资料库">
+<style>
+:root{
+  --bg:#0c1220;
+  --bg-soft:#111a2e;
+  --panel:#151f36;
+  --panel-2:#1a2742;
+  --line:#26344f;
+  --line-soft:#1e2b44;
+  --text:#e8eef9;
+  --text-2:#a9b8d0;
+  --text-3:#7c8ca6;
+  --brand:#2fd6c4;
+  --brand-2:#22a8a0;
+  --accent:#f5b544;
+  --accent-2:#ff7a59;
+  --violet:#8a7bff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 28px rgba(0,0,0,.36);
+  --maxw:1340px;
+  --ann-h:38px;
+  --head-h:66px;
+  --stick:calc(var(--ann-h) + var(--head-h));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1100px 520px at 78% -8%, rgba(47,214,196,.13), transparent 62%),
+    radial-gradient(880px 460px at 6% 4%, rgba(138,123,255,.12), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.32;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶公告条 ============ */
+.annbar{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#0f2a3f,#123a44 46%,#1c2b52);
+  border-bottom:1px solid rgba(47,214,196,.22);
+  font-size:13.5px;color:#cfe6ee;
+}
+.annbar .wrap{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:12px;overflow:hidden;
+}
+.annbar .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--brand);
+  box-shadow:0 0 0 0 rgba(47,214,196,.6);animation:pulse 2.4s infinite;flex:none;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,214,196,.55)}70%{box-shadow:0 0 0 8px rgba(47,214,196,0)}100%{box-shadow:0 0 0 0 rgba(47,214,196,0)}}
+.annbar .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.annbar .txt b{color:#fff}
+.annbar .jump{
+  flex:none;font-size:12.5px;padding:3px 10px;border-radius:999px;
+  border:1px solid rgba(47,214,196,.45);color:#9ff0e6;transition:.18s;
+}
+.annbar .jump:hover{background:rgba(47,214,196,.16);color:#fff}
+
+/* ============ 吸顶页头 ============ */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(12,18,32,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.head .wrap{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(145deg,#173a4d,#0f2438);
+  border:1px solid rgba(47,214,196,.4);
+  display:grid;place-items:center;
+  box-shadow:inset 0 0 14px rgba(47,214,196,.16);
+}
+.brand .mark svg{width:23px;height:23px;display:block}
+.brand .name{
+  font-size:19px;font-weight:800;letter-spacing:.6px;
+  background:linear-gradient(92deg,#ffffff,#8ff0e5 76%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.brand .sub{font-size:11px;color:var(--text-3);letter-spacing:2.2px;margin-top:-4px}
+.nav{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow:hidden}
+.nav a{
+  font-size:14px;color:var(--text-2);padding:7px 11px;border-radius:8px;
+  white-space:nowrap;transition:.16s;
+}
+.nav a:hover{color:#fff;background:rgba(47,214,196,.1)}
+.head .tools{display:flex;align-items:center;gap:9px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 13px;
+}
+.search input{
+  width:132px;background:none;border:0;color:var(--text);font-size:13.5px;outline:none;
+}
+.search input::placeholder{color:var(--text-3)}
+.search button{
+  border:0;border-radius:999px;padding:4px 12px;cursor:pointer;font-size:13px;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#04211f;font-weight:700;
+}
+.search button:hover{filter:brightness(1.08)}
+.btn-ghost{
+  border:1px solid var(--line);background:rgba(255,255,255,.03);
+  color:var(--text-2);border-radius:9px;padding:6px 13px;font-size:13.5px;cursor:pointer;
+  transition:.16s;
+}
+.btn-ghost:hover{color:#fff;border-color:var(--brand);background:rgba(47,214,196,.1)}
+.menu-btn{display:none}
+
+/* ============ 布局 ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:184px minmax(0,1fr) 268px;
+  gap:26px;
+  align-items:start;
+  padding:26px 0 48px;
+}
+section[id]{scroll-margin-top:calc(var(--stick) + 16px)}
+.channel-col,.aside-col{position:sticky;top:calc(var(--stick) + 18px)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:
+    radial-gradient(720px 340px at 88% 0%, rgba(47,214,196,.2), transparent 66%),
+    radial-gradient(560px 300px at 4% 100%, rgba(138,123,255,.18), transparent 68%),
+    linear-gradient(160deg,#131f36,#0e1728 68%);
+  padding:38px 34px 34px;
+  box-shadow:var(--shadow);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:30px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:1.4px;color:#8ff0e5;
+  border:1px solid rgba(47,214,196,.36);border-radius:999px;
+  padding:4px 12px;background:rgba(47,214,196,.08);margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,3.7vw,44px);letter-spacing:1px;margin-bottom:14px;
+  background:linear-gradient(96deg,#ffffff,#a8f6ec 82%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .lede{color:var(--text-2);font-size:15.5px;max-width:38em;margin-bottom:22px}
+.hero .lede strong{color:#d8fbf5;font-weight:600}
+.cta-row{display:flex;flex-wrap:wrap;gap:11px;margin-bottom:24px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:10px;
+  padding:10px 20px;font-size:14.5px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:.18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#04211f;box-shadow:0 8px 20px rgba(47,214,196,.24)}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-line{border-color:rgba(255,255,255,.18);color:var(--text);background:rgba(255,255,255,.04)}
+.btn-line:hover{border-color:var(--brand);color:#fff;background:rgba(47,214,196,.12)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08)}
+.hero-stats div b{display:block;font-size:19px;color:#fff;letter-spacing:.4px}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+.hero-visual{position:relative;min-height:250px}
+.hero-visual svg{width:100%;height:auto;display:block}
+.hero-tag{
+  position:absolute;font-size:12px;padding:5px 11px;border-radius:999px;
+  background:rgba(12,18,32,.82);border:1px solid var(--line);color:var(--text-2);
+  backdrop-filter:blur(6px);white-space:nowrap;
+}
+.hero-tag.t1{top:2%;left:0;border-color:rgba(47,214,196,.44);color:#9ff0e6}
+.hero-tag.t2{top:38%;right:-2%;border-color:rgba(245,181,68,.42);color:#f8d28c}
+.hero-tag.t3{bottom:6%;left:8%;border-color:rgba(138,123,255,.44);color:#c2b9ff}
+
+/* ============ 通用板块 ============ */
+.block{margin-bottom:30px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:15px;flex-wrap:wrap}
+.block-head h2{
+  font-size:20px;letter-spacing:.4px;display:flex;align-items:center;gap:9px;
+}
+.block-head h2::before{
+  content:"";width:4px;height:18px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--violet));
+}
+.block-head .hint{font-size:13px;color:var(--text-3)}
+.block-head .more{font-size:13px;color:var(--brand);white-space:nowrap}
+.block-head .more:hover{text-decoration:underline}
+
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;
+}
+.card-h3{font-size:16.5px;margin-bottom:10px;color:#fff}
+.prose p{color:var(--text-2);font-size:15px;margin-bottom:12px}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:#d8fbf5;font-weight:600}
+.prose ul{margin:10px 0 0;display:grid;gap:7px}
+.prose ul li{
+  position:relative;padding-left:16px;font-size:14.5px;color:var(--text-2);
+}
+.prose ul li::before{
+  content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;
+  background:var(--brand);opacity:.85;
+}
+
+/* 左频道栏 */
+.channel-col .panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;overflow:hidden;
+}
+.channel-col .panel-title{
+  font-size:12px;letter-spacing:2px;color:var(--text-3);padding:2px 6px 10px;
+  border-bottom:1px solid var(--line-soft);margin-bottom:8px;
+}
+.chan-list{display:grid;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 9px;border-radius:8px;font-size:14px;color:var(--text-2);transition:.15s;
+}
+.chan-list a:hover{background:rgba(47,214,196,.1);color:#fff}
+.chan-list a .n{font-size:11.5px;color:var(--text-3);background:rgba(255,255,255,.05);border-radius:6px;padding:1px 6px}
+.chan-list a:hover .n{color:#9ff0e6;background:rgba(47,214,196,.16)}
+.chan-note{
+  margin-top:12px;padding:11px 12px;border-radius:10px;font-size:12.5px;color:var(--text-3);
+  background:rgba(47,214,196,.07);border:1px dashed rgba(47,214,196,.28);line-height:1.6;
+}
+
+/* 右辅助栏 */
+.aside-col{display:grid;gap:18px}
+.aside-box{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 17px;
+}
+.aside-box h3{
+  font-size:14px;letter-spacing:.6px;margin-bottom:12px;color:#fff;
+  display:flex;align-items:center;gap:7px;
+}
+.aside-box h3::before{content:"";width:3px;height:14px;border-radius:2px;background:var(--accent)}
+.rank-list{display:grid;gap:9px;counter-reset:rk}
+.rank-list li{
+  display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:8px;align-items:center;
+  font-size:13.5px;color:var(--text-2);
+}
+.rank-list li::before{
+  counter-increment:rk;content:counter(rk);
+  width:19px;height:19px;border-radius:6px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;color:var(--text-3);background:rgba(255,255,255,.06);
+}
+.rank-list li:nth-child(1)::before{background:var(--accent);color:#2a1c00}
+.rank-list li:nth-child(2)::before{background:#b9c6db;color:#1a2434}
+.rank-list li:nth-child(3)::before{background:#cd8a5c;color:#2a1608}
+.rank-list li .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-list li .t:hover{color:#fff}
+.rank-list li .v{font-size:11.5px;color:var(--text-3);flex:none}
+.update-flow{display:grid;gap:10px}
+.update-flow li{font-size:13px;color:var(--text-2);padding-left:14px;position:relative;line-height:1.6}
+.update-flow li::before{
+  content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px rgba(47,214,196,.14);
+}
+.update-flow li time{display:block;font-size:11.5px;color:var(--text-3);margin-top:1px}
+
+/* ============ 精选卡片 ============ */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px}
+.g-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.g-card:hover{transform:translateY(-3px);border-color:rgba(47,214,196,.5);box-shadow:0 12px 26px rgba(0,0,0,.36)}
+.g-card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.g-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.g-card:hover .thumb img{transform:scale(1.05)}
+.g-card .kind{
+  position:absolute;left:9px;top:9px;font-size:11.5px;padding:2px 9px;border-radius:6px;
+  background:rgba(9,16,28,.82);border:1px solid rgba(47,214,196,.4);color:#9ff0e6;backdrop-filter:blur(4px);
+}
+.g-card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.g-card h4{font-size:15px;color:#fff;line-height:1.42}
+.g-card h4:hover{color:#9ff0e6}
+.g-card .desc{font-size:13px;color:var(--text-2);line-height:1.64;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11.5px;padding:1px 8px;border-radius:5px;color:var(--text-2);
+  background:rgba(255,255,255,.05);border:1px solid var(--line-soft);
+}
+.tag.hot{color:#f8d28c;border-color:rgba(245,181,68,.34);background:rgba(245,181,68,.09)}
+.g-card .meta{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:12px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:9px;
+}
+.g-card .meta .score{color:var(--accent);font-weight:700}
+
+/* ============ 最新动态 ============ */
+.feed{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+.feed li{
+  display:grid;grid-template-columns:74px minmax(0,1fr);gap:14px;
+  padding:12px 18px;border-bottom:1px solid var(--line-soft);
+  align-items:baseline;transition:.15s;
+}
+.feed li:last-child{border-bottom:0}
+.feed li:hover{background:rgba(47,214,196,.055)}
+.feed .when{font-size:12px;color:var(--brand);letter-spacing:.3px;white-space:nowrap}
+.feed .what{font-size:14px;color:var(--text-2);line-height:1.62}
+.feed .what b{color:#fff;font-weight:600}
+.feed .what span{color:var(--text-3);font-size:13px}
+
+/* ============ 分类入口 ============ */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;
+  background:linear-gradient(150deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);border-radius:11px;padding:13px 15px;transition:.18s;
+}
+.cat-item:hover{border-color:var(--brand);background:rgba(47,214,196,.1)}
+.cat-item b{font-size:14.5px;color:#fff}
+.cat-item span{font-size:12px;color:var(--text-3);line-height:1.5}
+
+/* ============ 深度解析 ============ */
+.deep{
+  background:linear-gradient(165deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);border-radius:18px;padding:28px 30px;
+}
+.deep h3{
+  font-size:17px;color:#fff;margin:22px 0 9px;padding-left:12px;position:relative;
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep h3::before{
+  content:"";position:absolute;left:0;top:2px;bottom:2px;width:3px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--violet));
+}
+.deep p{font-size:15px;color:var(--text-2);margin-bottom:10px}
+.deep strong{color:#d8fbf5;font-weight:600}
+.deep ol{display:grid;gap:8px;margin:8px 0 4px;counter-reset:dp}
+.deep ol li{
+  counter-increment:dp;position:relative;padding-left:30px;font-size:14.5px;color:var(--text-2);
+}
+.deep ol li::before{
+  content:counter(dp);position:absolute;left:0;top:2px;
+  width:20px;height:20px;border-radius:6px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;color:#04211f;background:rgba(47,214,196,.65);
+}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 4px}
+.compare >div{
+  background:rgba(9,16,28,.5);border:1px solid var(--line);border-radius:11px;padding:13px 15px;
+}
+.compare h4{font-size:13.5px;color:var(--brand);margin-bottom:6px}
+.compare p{font-size:13.5px;margin:0;color:var(--text-2)}
+
+/* ============ 体验指南 ============ */
+.steps{display:grid;gap:12px;counter-reset:st}
+.step{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 17px;
+}
+.step .idx{
+  counter-increment:st;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:14px;color:#04211f;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+}
+.step .idx::before{content:counter(st)}
+.step h4{font-size:14.5px;color:#fff;margin-bottom:4px}
+.step p{font-size:13.8px;color:var(--text-2);line-height:1.66}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:11px;overflow:hidden;
+  transition:.18s;
+}
+.faq details[open]{border-color:rgba(47,214,196,.5);background:var(--panel-2)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:14px 44px 14px 17px;position:relative;
+  font-size:14.5px;font-weight:600;color:#eaf3ff;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:19px;color:var(--brand);font-weight:400;transition:.2s;
+}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{color:#9ff0e6}
+.faq .ans{padding:0 17px 15px;font-size:14px;color:var(--text-2);line-height:1.72;border-top:1px solid var(--line-soft);padding-top:12px}
+
+/* ============ 评论 ============ */
+.cmt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 15px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.cmt .who{display:flex;align-items:center;gap:9px}
+.cmt .av{
+  width:29px;height:29px;border-radius:9px;flex:none;display:grid;place-items:center;
+  font-size:12.5px;font-weight:800;color:#04211f;
+}
+.cmt .who b{font-size:13.5px;color:#eaf3ff;font-weight:600}
+.cmt .who span{font-size:11.5px;color:var(--text-3)}
+.cmt p{font-size:13.6px;color:var(--text-2);line-height:1.68}
+.cmt p em{font-style:normal;color:#9ff0e6}
+
+/* ============ 资讯 ============ */
+.news-list{display:grid;gap:12px}
+.news{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:15px;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px;transition:.18s;
+}
+.news:hover{border-color:rgba(47,214,196,.45)}
+.news img{width:132px;height:88px;object-fit:cover;border-radius:8px}
+.news h4{font-size:14.5px;color:#fff;margin-bottom:5px;line-height:1.42}
+.news h4:hover{color:#9ff0e6}
+.news p{font-size:13.2px;color:var(--text-2);line-height:1.62}
+.news time{display:inline-block;font-size:11.5px;color:var(--text-3);margin-bottom:4px}
+
+/* ============ 推荐标签 ============ */
+.reco{display:flex;flex-wrap:wrap;gap:9px}
+.reco a{
+  font-size:13.5px;padding:7px 14px;border-radius:9px;color:var(--text-2);
+  background:var(--panel);border:1px solid var(--line);transition:.16s;
+}
+.reco a:hover{color:#04211f;background:linear-gradient(120deg,var(--brand),var(--brand-2));border-color:transparent;font-weight:600}
+.reco a small{font-size:11px;color:var(--text-3);margin-left:5px}
+.reco a:hover small{color:rgba(4,33,31,.7)}
+
+/* ============ 榜单 + 时间线 ============ */
+.two-col{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:18px}
+.board{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.board h3{font-size:15px;color:#fff;margin-bottom:13px}
+.board-row{
+  display:grid;grid-template-columns:26px minmax(0,1fr) 66px;gap:10px;align-items:center;
+  padding:8px 0;border-bottom:1px dashed var(--line-soft);font-size:13.6px;
+}
+.board-row:last-child{border-bottom:0}
+.board-row .no{font-weight:800;font-size:13px;color:var(--text-3)}
+.board-row:nth-child(1) .no{color:var(--accent)}
+.board-row:nth-child(2) .no{color:#c7d4e6}
+.board-row:nth-child(3) .no{color:#e0a071}
+.board-row .nm{color:var(--text-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.board-row .nm:hover{color:#fff}
+.board-row .bar{
+  height:6px;border-radius:4px;background:rgba(255,255,255,.07);overflow:hidden;position:relative;
+}
+.board-row .bar i{
+  display:block;height:100%;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--violet));
+}
+.timeline{display:grid;gap:0;padding-left:6px}
+.timeline li{
+  position:relative;padding:0 0 15px 20px;border-left:1px solid var(--line);
+  font-size:13.6px;color:var(--text-2);
+}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-4.5px;top:6px;width:8px;height:8px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px rgba(47,214,196,.14);
+}
+.timeline li b{color:#fff;font-weight:600;display:block;font-size:13.8px}
+.timeline li span{font-size:12px;color:var(--text-3)}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;padding:22px;border:1px dashed var(--line);border-radius:12px;
+  text-align:center;font-size:14px;color:var(--text-3);background:rgba(255,255,255,.02);
+}
+.no-result.show{display:block}
+
+/* ============ 页尾 ============ */
+.foot{
+  border-top:1px solid var(--line);background:#0a1020;margin-top:8px;
+}
+.foot .wrap{padding:34px 20px 22px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:26px;padding-bottom:24px;border-bottom:1px solid var(--line-soft)}
+.foot-brand .brand{margin-bottom:11px}
+.foot-brand p{font-size:13.4px;color:var(--text-3);line-height:1.72;max-width:30em}
+.foot-col h4{font-size:13px;color:#dfe9f7;margin-bottom:10px;letter-spacing:.8px}
+.foot-col a{display:block;font-size:13px;color:var(--text-3);padding:3px 0;transition:.15s}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;
+  padding-top:16px;font-size:12.4px;color:var(--text-3);line-height:1.8;
+}
+.foot-bottom .disc{max-width:52em}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:168px minmax(0,1fr);}
+  .aside-col{position:static;grid-column:1 / -1;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));display:grid}
+}
+@media (max-width:1024px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .head .wrap{gap:14px}
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .hero-visual{max-width:420px;margin:0 auto}
+  .layout{grid-template-columns:minmax(0,1fr);gap:22px}
+  .channel-col{
+    position:static;order:-1;
+  }
+  .channel-col .panel{padding:12px}
+  .chan-list{
+    grid-template-columns:repeat(auto-fill,minmax(126px,1fr));display:grid;
+  }
+  .chan-note{display:none}
+  .two-col{grid-template-columns:1fr}
+  .search input{width:96px}
+}
+@media (max-width:740px){
+  :root{--ann-h:34px;--head-h:58px}
+  body{font-size:15px}
+  .wrap{padding:0 14px}
+  .annbar .wrap{padding:0 14px;gap:8px;font-size:12.5px}
+  .annbar .jump{display:none}
+  .head .wrap{padding:0 14px;gap:10px}
+  .brand .name{font-size:17px}
+  .brand .sub{display:none}
+  .brand .mark{width:33px;height:33px;border-radius:9px}
+  .search{padding:4px 5px 4px 10px}
+  .search input{width:74px;font-size:12.5px}
+  .search button{padding:3px 9px;font-size:12px}
+  .hero{padding:24px 18px 22px;border-radius:16px}
+  .hero h1{font-size:28px}
+  .hero .lede{font-size:14.4px}
+  .hero-stats{gap:16px}
+  .hero-stats div b{font-size:16px}
+  .card{padding:16px 15px}
+  .deep{padding:20px 17px}
+  .card-grid{grid-template-columns:1fr 1fr;gap:11px}
+  .g-card .body{padding:11px 11px 12px;gap:6px}
+  .g-card h4{font-size:13.8px}
+  .g-card .desc{font-size:12.4px}
+  .g-card .meta{font-size:11.2px}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .feed li{grid-template-columns:1fr;gap:3px;padding:11px 14px}
+  .feed .what{font-size:13.4px}
+  .news{grid-template-columns:96px minmax(0,1fr);gap:11px}
+  .news img{width:96px;height:72px}
+  .news h4{font-size:13.6px}
+  .news p{font-size:12.4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .cmt-grid{grid-template-columns:1fr}
+  .step{padding:13px 14px;grid-template-columns:30px minmax(0,1fr);gap:11px}
+  .compare{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr 1fr;gap:20px}
+  .foot-brand{grid-column:1 / -1}
+  .block-head h2{font-size:17.5px}
+  .board{padding:15px 15px}
+}
+@media (max-width:400px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-tag{font-size:11px;padding:4px 8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="annbar" id="annbar">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="txt">本周新增 <b>12 份</b> 战队与选手档案 · 天府新区线下赛程更新至 12 月 14 日 · <b>川渝高校联赛</b> 决赛今晚 20:00 开播</span>
+    <a class="jump" href="#latest">看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="777成电 首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 9.5 11 22l4.2-8.6L19.4 22 24.6 9.5" stroke="#2fd6c4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="26.4" cy="7.2" r="2.2" fill="#f5b544"/>
+          <path d="M5 25.6h22" stroke="#8a7bff" stroke-width="1.8" stroke-linecap="round" opacity=".85"/>
+        </svg>
+      </span>
+      <span>
+        <span class="name">777成电</span>
+        <span class="sub">CHENGDU ESPORTS</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选档案</a>
+      <a href="#latest">今日更新</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观赛路径</a>
+      <a href="#faq">问答</a>
+      <a href="#board">榜单</a>
+    </nav>
+    <div class="tools">
+      <div class="search">
+        <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索条目</label>
+        <input id="q" type="search" placeholder="搜战队 / 选手 / 赛程" autocomplete="off">
+        <button type="button" id="qbtn">搜索</button>
+      </div>
+      <button class="btn-ghost menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navMobile">频道</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">成都 · 川渝电竞档案库</span>
+        <h1 id="heroTitle">777成电</h1>
+        <p class="lede">把成都与川渝地区的电竞赛事、战队阵容、选手履历和线下观赛信息整理成可查的档案。<strong>覆盖英雄联盟、无畏契约、CS2、王者荣耀、街霸 6</strong> 五个项目的本地赛事与队伍，记录赛程、赛果、名单变动和场馆信息，供观众、报名选手与社区组织者查阅。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#picks">浏览战队档案</a>
+          <a class="btn btn-line" href="#latest">查看今日赛程更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186</b><span>战队与选手档案</span></div>
+          <div><b>42</b><span>在册本地赛事</span></div>
+          <div><b>12</b><span>常用线下场馆</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 340 280" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2fd6c4" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#8a7bff" stop-opacity=".55"/>
+            </linearGradient>
+            <linearGradient id="gB" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#f5b544" stop-opacity=".8"/>
+              <stop offset="1" stop-color="#ff7a59" stop-opacity=".35"/>
+            </linearGradient>
+          </defs>
+          <circle cx="176" cy="138" r="104" stroke="#26344f" stroke-width="1"/>
+          <circle cx="176" cy="138" r="76" stroke="#26344f" stroke-width="1" stroke-dasharray="4 6"/>
+          <path d="M176 34 L272 192 L80 192 Z" fill="none" stroke="url(#gA)" stroke-width="2"/>
+          <path d="M176 242 L80 84 L272 84 Z" fill="none" stroke="url(#gB)" stroke-width="1.6" opacity=".8"/>
+          <circle cx="176" cy="138" r="30" fill="#0d1728" stroke="#2fd6c4" stroke-width="2"/>
+          <text x="176" y="146" text-anchor="middle" font-size="20" font-weight="800" fill="#8ff0e5" font-family="sans-serif">777</text>
+          <g fill="#2fd6c4">
+            <circle cx="176" cy="34" r="4"/><circle cx="272" cy="192" r="4"/><circle cx="80" cy="192" r="4"/>
+          </g>
+          <g fill="#f5b544">
+            <circle cx="176" cy="242" r="3.4"/><circle cx="80" cy="84" r="3.4"/><circle cx="272" cy="84" r="3.4"/>
+          </g>
+          <rect x="26" y="226" width="60" height="6" rx="3" fill="#1e2b44"/>
+          <rect x="26" y="240" width="38" height="6" rx="3" fill="#1e2b44"/>
+        </svg>
+        <span class="hero-tag t1">LPL 春季赛 · 成都站</span>
+        <span class="hero-tag t2">高校联赛决赛</span>
+        <span class="hero-tag t3">天府电竞馆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主体三栏 -->
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="channel-col" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <nav class="chan-list" id="chanList" aria-label="内容频道">
+          <a href="#overview">领域概览 <span class="n">01</span></a>
+          <a href="#picks">精选档案 <span class="n">02</span></a>
+          <a href="#latest">今日更新 <span class="n">03</span></a>
+          <a href="#cats">项目分类 <span class="n">04</span></a>
+          <a href="#deep">深度解析 <span class="n">05</span></a>
+          <a href="#guide">观赛路径 <span class="n">06</span></a>
+          <a href="#board">赛果榜单 <span class="n">07</span></a>
+          <a href="#timeline">档案时间线 <span class="n">08</span></a>
+          <a href="#faq">常见问答 <span class="n">09</span></a>
+          <a href="#comments">社区评论 <span class="n">10</span></a>
+          <a href="#news">相关资讯 <span class="n">11</span></a>
+          <a href="#reco">延伸推荐 <span class="n">12</span></a>
+        </nav>
+        <div class="chan-note">频道按项目与档案类型划分，本地赛事信息以主办方公告为准。</div>
+      </div>
+    </aside>
+
+    <!-- 中主内容 -->
+    <main>
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>成都电竞的当下图景</h2>
+          <span class="hint">五个项目 · 186 份档案</span>
+        </div>
+        <div class="card prose">
+          <p>成都的电竞生态由三条线交织：一是<strong>职业与半职业梯队</strong>，包括 LPL 体系的青训队、无畏契约的挑战者赛队伍，以及长期驻扎高新区的 CS2 俱乐部；二是<strong>高校与社区联赛</strong>，川大、电子科大、西南交大等校队构成的川渝高校联赛，是本地选手最主要的上升通道；三是<strong>线下场馆日常</strong>，天府电竞馆、东郊记忆电竞空间、春熙路商圈的快闪赛场形成了密集的周末赛程。</p>
+          <p>777成电 收录的档案以可查证的赛程、名单和赛果为核心。热门方向集中在五类：英雄联盟本地联赛与青训选拔、无畏契约挑战者赛西南赛区、CS2 城市赛、王者荣耀城市赛成都站，以及街霸 6 与拳皇 15 的格斗游戏周赛。近两年新增最多的是<strong>女子战队</strong>与<strong>高校二队</strong>两类档案，报名人数增长明显。</p>
+          <p>对观众而言，值得优先关注的是赛程密度与场馆可达性；对想参赛的选手，更该看的是报名门槛、队伍名单空缺和过往赛果。以下各板块按这两种需求分别展开。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选档案 -->
+      <section class="block" id="picks">
+        <div class="block-head">
+          <h2>精选战队与选手档案</h2>
+          <a class="more" href="#cats">按项目查看 →</a>
+        </div>
+        <div class="card-grid" id="pickGrid">
+
+          <article class="g-card" data-key="锦城电竞 英雄联盟 青训">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/cd-jincheng-lol11/400/300" alt="锦城电竞英雄联盟青训队队徽与训练室画面" width="400" height="300" loading="lazy">
+              <span class="kind">英雄联盟</span>
+            </div>
+            <div class="body">
+              <h4>锦城电竞 · LOL 青训队</h4>
+              <p class="desc">驻扎高新区的青训梯队，2025 赛季向 LPL 体系输送两名辅助。名单以 17—19 岁本地选手为主，训练赛程每周公开。</p>
+              <div class="tags"><span class="tag">青训选拔</span><span class="tag">成都高新</span><span class="tag hot">输送 2 人</span></div>
+              <div class="meta"><span>更新 11-26</span><span class="score">档案 4.7</span></div>
+            </div>
+          </article>
+
+          <article class="g-card" data-key="熊猫突击 无畏契约 挑战者赛">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/cd-panda-val07/400/300" alt="熊猫突击无畏契约战队比赛现场画面" width="400" height="300" loading="lazy">
+              <span class="kind">无畏契约</span>
+            </div>
+            <div class="body">
+              <h4>熊猫突击 · 无畏契约分部</h4>
+              <p class="desc">挑战者赛西南赛区常客，主打双烟体系。2025 秋季赛小组第二出线，队内指挥“川子”是本地解说常邀嘉宾。</p>
+              <div class="tags"><span class="tag">挑战者赛</span><span class="tag">西南赛区</span><span class="tag">双烟体系</span></div>
+              <div class="meta"><span>更新 11-27</span><span class="score">档案 4.5</span></div>
+            </div>
+          </article>
+
+          <article class="g-card" data-key="天府枪线 CS2 城市赛">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/cd-tianfu-cs2-23/400/300" alt="天府枪线CS2战队在局域网赛场的合影" width="400" height="300" loading="lazy">
+              <span class="kind">CS2</span>
+            </div>
+            <div class="body">
+              <h4>天府枪线 · CS2 五人组</h4>
+              <p class="desc">由前高校联赛选手组建，两年内拿下三站城市赛冠军。以 Mirage 与 Ancient 的地图池见长，擅长前期道具压制。</p>
+              <div class="tags"><span class="tag">城市赛</span><span class="tag">Mirage</span><span class="tag hot">三站冠军</span></div>
+              <div class="meta"><span>更新 11-24</span><span class="score">档案 4.8</span></div>
+            </div>
+          </article>
+
+          <article class="g-card" data-key="蓉城玫瑰 女子战队 王者荣耀">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/cd-rose-hok31/400/300" alt="蓉城玫瑰女子王者荣耀战队训练赛画面" width="400" height="300" loading="lazy">
+              <span class="kind">王者荣耀</span>
+            </div>
+            <div class="body">
+              <h4>蓉城玫瑰 · 女子战队</h4>
+              <p class="desc">成都较早成建制的女子队伍，2025 年参加城市赛成都站与女子邀请赛。队内射手位公开招募替补，要求王者 60 星以上。</p>
+              <div class="tags"><span class="tag">女子战队</span><span class="tag">城市赛</span><span class="tag">招募中</span></div>
+              <div class="meta"><span>更新 11-28</span><span class="score">档案 4.4</span></div>
+            </div>
+          </article>
+
+          <article class="g-card" data-key="东郊格斗 街霸6 周赛">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/cd-fight-sf6-08/400/300" alt="东郊记忆格斗游戏周赛街霸6对战台画面" width="400" height="300" loading="lazy">
+              <span class="kind">街霸 6</span>
+            </div>
+            <div class="body">
+              <h4>东郊格斗 · 街霸 6 周赛圈</h4>
+              <p class="desc">每周四在东郊记忆固定开赛的格斗游戏社群，主赛项目街霸 6，副赛拳皇 15。累计 68 期，积分榜前三常年稳定。</p>
+              <div class="tags"><span class="tag">周赛</span><span class="tag">东郊记忆</span><span class="tag">积分榜</span></div>
+              <div class="meta"><span>更新 11-28</span><span class="score">档案 4.6</span></div>
+            </div>
+          </article>
+
+          <article class="g-card" data-key="电子科大 高校联赛 校队">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/cd-uestc-univ19/400/300" alt="电子科技大学高校联赛校队比赛现场画面" width="400" height="300" loading="lazy">
+              <span class="kind">高校联赛</span>
+            </div>
+            <div class="body">
+              <h4>电子科大 · 高校联赛校队</h4>
+              <p class="desc">川渝高校联赛常驻队伍，2025 秋季赛打入四强。队伍分一队与二队，二队每年九月集中招新，接受跨校联训。</p>
+              <div class="tags"><span class="tag">高校联赛</span><span class="tag">四强</span><span class="tag">招新</span></div>
+              <div class="meta"><span>更新 11-25</span><span class="score">档案 4.5</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="latest">
+        <div class="block-head">
+          <h2>今日更新与赛程变动</h2>
+          <span class="hint">11 月 29 日 更新 9 条</span>
+        </div>
+        <ul class="feed">
+          <li><span class="when">今日 20:00</span><span class="what"><b>川渝高校联赛决赛</b> 电子科大 vs 西南交大，BO5 全程直播 <span>· 天府电竞馆 A 厅</span></span></li>
+          <li><span class="when">今日 18:30</span><span class="what"><b>蓉城玫瑰女子战队</b> 射手位招募截止，已收到 23 份试训申请 <span>· 名单 12 月初公布</span></span></li>
+          <li><span class="when">今日 16:10</span><span class="what"><b>熊猫突击</b> 公布挑战者赛西南赛区第二轮名单，替补辅助替换为原二队选手“小满”</span></li>
+          <li><span class="when">今日 14:00</span><span class="what"><b>天府枪线</b> 城市赛成都站第三轮赛果更新，2:0 击败“青羊五号”，晋级八强</span></li>
+          <li><span class="when">今日 11:20</span><span class="what"><b>东郊格斗第 68 期周赛</b> 报名开放，街霸 6 限 32 人，拳皇 15 限 16 人</span></li>
+          <li><span class="when">今日 10:05</span><span class="what"><b>锦城电竞青训队</b> 发布 12 月训练赛日程，公开 6 场与 LPL 体系队伍的对抗赛</span></li>
+          <li><span class="when">昨日 21:40</span><span class="what"><b>天府电竞馆</b> 12 月场地排期公示，周末档已排满 8 个赛事日 <span>· 工作日仍可预约</span></span></li>
+          <li><span class="when">昨日 19:15</span><span class="what"><b>王者荣耀城市赛成都站</b> 报名通道重开，新增 16 个公开组名额</span></li>
+          <li><span class="when">昨日 17:00</span><span class="what"><b>成都女子邀请赛</b> 公布赛制，小组循环加双败淘汰，共 8 支队伍参赛</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2>按项目与档案类型查找</h2>
+          <span class="hint">8 个分类</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#picks"><b>英雄联盟</b><span>本地联赛、青训梯队与选拔名单</span></a>
+          <a class="cat-item" href="#picks"><b>无畏契约</b><span>挑战者赛西南赛区与队伍阵容</span></a>
+          <a class="cat-item" href="#picks"><b>CS2</b><span>城市赛战队、地图池与赛果</span></a>
+          <a class="cat-item" href="#picks"><b>王者荣耀</b><span>城市赛成都站与女子战队</span></a>
+          <a class="cat-item" href="#picks"><b>格斗游戏</b><span>街霸 6、拳皇 15 周赛与积分榜</span></a>
+          <a class="cat-item" href="#latest"><b>高校联赛</b><span>川渝校队、招新与联训信息</span></a>
+          <a class="cat-item" href="#board"><b>选手资料库</b><span>履历、位置、转会与试训记录</span></a>
+          <a class="cat-item" href="#guide"><b>线下观赛</b><span>场馆交通、票务与赛程时段</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>深度解析：川渝赛区怎么看</h2>
+          <span class="hint">项目差异 · 赛制 · 判断维度</span>
+        </div>
+        <div class="deep prose">
+          <h3>三个项目的赛事节奏差别很大</h3>
+          <p><strong>英雄联盟</strong>本地赛事以季度为周期，青训选拔集中在每年一月与七月，赛程跨度长、单场信息密度高；<strong>无畏契约</strong>挑战者赛采用分阶段小组赛，西南赛区的队伍常在两周内打完四到五场，变动快、名单调整频繁；<strong>CS2 城市赛</strong>则以周末单日赛为主，一场比赛从上午打到晚上，观赛体验最接近线下聚会。</p>
+          <p>这意味着查赛程时的关注点不同：看 LOL 要看阶段节点与转会窗口；看无畏契约要紧跟名单公告；看 CS2 城市赛只需盯周末排期和场馆。</p>
+
+          <h3>同为“战队档案”，职业梯队与高校校队差别在哪</h3>
+          <div class="compare">
+            <div>
+              <h4>职业与半职业梯队</h4>
+              <p>有固定训练时间与教练组，名单变动需公告，赛果进入体系积分。适合长期跟踪，判断依据是输送记录与训练赛质量。</p>
+            </div>
+            <div>
+              <h4>高校与社区校队</h4>
+              <p>成员随学期流动，招新集中在九月，赛果以校际联赛为主。适合想参赛的人参考门槛与队伍空缺位置。</p>
+            </div>
+          </div>
+
+          <h3>判断一支本地队伍值不值得跟，看这四个维度</h3>
+          <ol>
+            <li><strong>名单稳定性</strong>：半年内换人超过三人，通常意味着体系重建，赛果波动大。</li>
+            <li><strong>赛果含金量</strong>：同为冠军，城市赛 32 队规模与 8 队邀请赛差别明显，看参赛队伍数量与对手层级。</li>
+            <li><strong>训练与曝光</strong>：公开训练赛、赛后复盘的队伍，信息更透明，也更容易判断真实水平。</li>
+            <li><strong>梯队衔接</strong>：有无二队、有无向更高层级输送的记录，决定这支队伍是终点还是跳板。</li>
+          </ol>
+
+          <h3>观赛与参赛是两条不同的路径</h3>
+          <p>观众关心的是场馆距离、场次时段与是否直播；报名选手关心的是报名门槛、段位要求、队伍空缺与试训时间。同一份档案里，这两类信息常常混在一起，查看时应先确认自己属于哪一侧，再决定看名单还是看排期。格斗游戏周赛是例外——观赛与参赛几乎零门槛，现场报名即可上场，这也是它长期维持高活跃度的原因。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>第一次接触川渝电竞的观看顺序</h2>
+          <span class="hint">从看到参与的 4 步</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="idx" aria-hidden="true"></span>
+            <div>
+              <h4>先按项目筛选，而不是按热度</h4>
+              <p>如果你只熟悉一个项目，直接从对应分类进入。跨项目比较赛果没有意义，LOL 的 BO5 与 CS2 的单日赛节奏完全不同。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="idx" aria-hidden="true"></span>
+            <div>
+              <h4>再看赛程密度与场馆可达性</h4>
+              <p>天府电竞馆与东郊记忆两地相距较远，同一天两场赛事往往只能选一场。先确认地点与时段，再决定看哪场。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="idx" aria-hidden="true"></span>
+            <div>
+              <h4>用赛果与名单判断一支队伍</h4>
+              <p>不要只看冠军数量。看近三个月的对手层级、换人频率和是否公开训练赛，这三项比头衔更能说明当前状态。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="idx" aria-hidden="true"></span>
+            <div>
+              <h4>想参赛就从门槛最低的入口开始</h4>
+              <p>格斗游戏周赛现场报名即可；城市赛需组队并提前两周报名；高校联赛要求在校身份。按门槛从低到高尝试，比直接冲职业选拔更现实。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问答</h2>
+          <span class="hint">6 个高频问题</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>川渝高校联赛一般多久更新一次赛程？</summary>
+            <div class="ans">秋季赛通常在九月开赛、十二月结束，赛程按轮次公布，每轮结束后三到五天内更新下一轮对阵。遇到校历考试周会整体顺延一周，具体以主办方公告为准。</div>
+          </details>
+          <details>
+            <summary>无畏契约挑战者赛西南赛区和城市赛有什么区别？</summary>
+            <div class="ans">挑战者赛属于体系内赛事，有积分与晋级通道，队伍需注册并提交固定名单；城市赛更开放，组队报名即可参加，赛程集中在周末。前者看长期排名，后者看单场成绩。</div>
+          </details>
+          <details>
+            <summary>第一次看本地电竞赛，从哪个项目开始比较好？</summary>
+            <div class="ans">如果只想感受现场氛围，推荐 CS2 城市赛或格斗游戏周赛，单日赛程完整、观众区开放、节奏紧凑。想认真跟一支队伍，则从英雄联盟青训队的公开训练赛开始看。</div>
+          </details>
+          <details>
+            <summary>想加入成都的女子战队，需要什么条件？</summary>
+            <div class="ans">多数女子战队要求对应项目达到一定段位，例如王者荣耀 60 星以上或无畏契约钻石以上，同时需要能保证每周固定训练时间。招募信息通常随档案更新，试训多为线上进行。</div>
+          </details>
+          <details>
+            <summary>战队档案里的“输送记录”是什么意思？</summary>
+            <div class="ans">指这支队伍向更高层级赛事或俱乐部输出选手的次数与名单。它是判断青训质量的核心指标，比单次赛果更能反映队伍的培养能力。</div>
+          </details>
+          <details>
+            <summary>成都的线下赛事一般在哪些场馆举行？</summary>
+            <div class="ans">常见的有天府电竞馆、东郊记忆电竞空间，以及春熙路商圈的快闪赛场。高校联赛多在校内体育馆举行，格斗游戏周赛长期固定在东郊记忆。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>社区评论</h2>
+          <span class="hint">16 条 · 按时间倒序</span>
+        </div>
+        <div class="cmt-grid">
+          <div class="cmt"><div class="who"><span class="av" style="background:#2fd6c4">阿</span><b>阿柚不加冰</b><span>2 小时前</span></div><p>锦城那支青训队的训练赛真的公开，上周看了两场，辅助的视野布置比很多一队还细。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#f5b544">青</span><b>青羊区老张</b><span>3 小时前</span></div><p>天府枪线的 Mirage 确实强，但 Ancient 打得一般，遇到会打后期的队伍容易崩。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a7bff">小</span><b>小满在练枪</b><span>4 小时前</span></div><p>熊猫突击换替补辅助这事有点突然，原二队那位大赛经验太少，西南赛区第二轮不好打。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#ff7a59">蓉</span><b>蓉城看客</b><span>5 小时前</span></div><p>女子邀请赛的赛制终于公布了，双败淘汰比去年单败合理很多，八支队伍也够看。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2fd6c4">东</span><b>东郊常客</b><span>6 小时前</span></div><p>第 68 期周赛了，街霸 6 限 32 人基本每次都满，建议想打的提前半小时到场排队。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#f5b544">电</span><b>电子科大二队</b><span>7 小时前</span></div><p>我们二队九月招新招了四个，跨校联训确实有用，跟西南交大打过之后节奏快了不少。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a7bff">不</span><b>不想打排位</b><span>8 小时前</span></div><p>高校联赛的赛程更新有点慢，上一轮打完等了一周才出对阵，希望主办方快点。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#ff7a59">川</span><b>川子解说</b><span>9 小时前</span></div><p>挑战者赛西南赛区今年整体水平比去年高，几支队伍的烟位配合已经接近正式联赛。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2fd6c4">天</span><b>天府三街打工人</b><span>10 小时前</span></div><p>天府电竞馆周末排满了，工作日反而好约，想练队的可以错峰。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#f5b544">玫</span><b>玫瑰替补席</b><span>11 小时前</span></div><p>王者 60 星这个门槛对女生队伍来说不算低，但也能理解，毕竟要打城市赛公开组。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a7bff">格</span><b>格斗小白鼠</b><span>12 小时前</span></div><p>街霸 6 周赛是我见过最友好的赛事，输了两轮还能继续打副赛，一场下来打了七八局。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#ff7a59">锦</span><b>锦江夜跑</b><span>14 小时前</span></div><p>看了下天府枪线的赛果，三站冠军里有两站参赛队伍不到十支，含金量得打个折。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2fd6c4">西</span><b>西南交大老李</b><span>16 小时前</span></div><p>决赛对电子科大，我们这边换了个新中单，能不能顶住前中期是关键。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#f5b544">C</span><b>CS2 只打狙</b><span>18 小时前</span></div><p>城市赛的赛制比线上舒服很多，局域网延迟稳定，裁判也专业。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a7bff">慢</span><b>慢慢看比赛</b><span>20 小时前</span></div><p>这个站把输送记录单独列出来挺好的，以前只能零散在论坛里找。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#ff7a59">成</span><b>成都南门观众</b><span>昨天</span></div><p>东郊记忆离我太远，天府电竞馆又排满，希望能多几个南边的场地。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <span class="hint">6 条 · 近两周</span>
+        </div>
+        <div class="news-list">
+          <article class="news">
+            <img src="https://picsum.photos/seed/cd-news-univ-final/600/400" alt="川渝高校联赛决赛现场舞台与观众席" width="600" height="400" loading="lazy">
+            <div>
+              <time>2025-11-28</time>
+              <h4>川渝高校联赛决赛定档 11 月 29 日，电子科大对阵西南交大</h4>
+              <p>决赛采用 BO5，在天府电竞馆 A 厅进行，现场开放 400 个观众席位，线上同步直播。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/cd-news-women-invite/600/400" alt="成都女子邀请赛赛制公布页面与参赛队伍名单" width="600" height="400" loading="lazy">
+            <div>
+              <time>2025-11-27</time>
+              <h4>成都女子邀请赛公布赛制，八支队伍小组循环加双败淘汰</h4>
+              <p>赛事首次引入双败淘汰，参赛队伍覆盖王者荣耀与无畏契约两个项目，报名截止 12 月 5 日。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/cd-news-cs2-city/600/400" alt="CS2城市赛成都站第三轮比赛对战台" width="600" height="400" loading="lazy">
+            <div>
+              <time>2025-11-26</time>
+              <h4>CS2 城市赛成都站第三轮战罢，天府枪线晋级八强</h4>
+              <p>本轮共 16 支队伍参赛，八强赛定于 12 月 6 日举行，场地仍在天府电竞馆。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/cd-news-fight-weekly/600/400" alt="东郊记忆格斗游戏周赛街霸6对战画面" width="600" height="400" loading="lazy">
+            <div>
+              <time>2025-11-25</time>
+              <h4>东郊格斗周赛累计 68 期，街霸 6 报名名额连续三个月满员</h4>
+              <p>主办方表示将在十二月增加一场副赛日，缓解报名压力，具体日期待场馆排期确认。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/cd-news-val-challenger/600/400" alt="无畏契约挑战者赛西南赛区比赛现场" width="600" height="400" loading="lazy">
+            <div>
+              <time>2025-11-24</time>
+              <h4>无畏契约挑战者赛西南赛区第二轮名单公示，三支队伍调整替补</h4>
+              <p>名单调整需在赛前 48 小时提交，本轮公示后进入锁定状态，赛季中期不再接受变更。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/cd-news-venue-plan/600/400" alt="天府电竞馆十二月场地排期公示表" width="600" height="400" loading="lazy">
+            <div>
+              <time>2025-11-22</time>
+              <h4>天府电竞馆十二月排期公示，周末档八个赛事日全部排满</h4>
+              <p>工作日场地仍可预约，高校联赛与城市赛占据主要时段，个人训练需提前一周申请。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="reco">
+        <div class="block-head">
+          <h2>延伸方向</h2>
+          <span class="hint">按内容方向延伸</span>
+        </div>
+        <div class="reco">
+          <a href="#deep">青训选拔标准 <small>体系</small></a>
+          <a href="#guide">线下观赛交通 <small>场馆</small></a>
+          <a href="#board">挑战者赛积分榜 <small>排名</small></a>
+          <a href="#picks">女子战队招募 <small>组队</small></a>
+          <a href="#timeline">档案解封记录 <small>时间线</small></a>
+          <a href="#faq">赛制差异对比 <small>规则</small></a>
+          <a href="#latest">十二月赛程排期 <small>日程</small></a>
+          <a href="#deep">高校二队联训 <small>校际</small></a>
+        </div>
+      </section>
+
+      <!-- 11 补充：榜单 + 时间线 -->
+      <section class="block" id="board">
+        <div class="block-head">
+          <h2>赛果榜单与档案时间线</h2>
+          <span class="hint">本月活跃度</span>
+        </div>
+        <div class="two-col">
+          <div class="board">
+            <h3>十一月本地队伍活跃榜</h3>
+            <div class="board-row"><span class="no">1</span><a class="nm" href="#picks">天府枪线 · CS2</a><span class="bar"><i style="width:96%"></i></span></div>
+            <div class="board-row"><span class="no">2</span><a class="nm" href="#picks">熊猫突击 · 无畏契约</a><span class="bar"><i style="width:88%"></i></span></div>
+            <div class="board-row"><span class="no">3</span><a class="nm" href="#picks">锦城电竞 · LOL 青训</a><span class="bar"><i style="width:81%"></i></span></div>
+            <div class="board-row"><span class="no">4</span><a class="nm" href="#picks">电子科大 · 高校校队</a><span class="bar"><i style="width:74%"></i></span></div>
+            <div class="board-row"><span class="no">5</span><a class="nm" href="#picks">蓉城玫瑰 · 女子战队</a><span class="bar"><i style="width:66%"></i></span></div>
+            <div class="board-row"><span class="no">6</span><a class="nm" href="#picks">东郊格斗 · 周赛圈</a><span class="bar"><i style="width:60%"></i></span></div>
+          </div>
+          <div class="board" id="timeline">
+            <h3>近期档案与解封记录</h3>
+            <ul class="timeline">
+              <li><b>熊猫突击替补名单解封</b><span>11-29 · 挑战者赛第二轮名单公示</span></li>
+              <li><b>蓉城玫瑰招募档案更新</b><span>11-28 · 射手位试训申请开放</span></li>
+              <li><b>天府枪线第三轮赛果入库</b><span>11-27 · 城市赛成都站八强</span></li>
+              <li><b>锦城电竞训练赛日程解封</b><span>11-26 · 十二月六场公开对抗</span></li>
+              <li><b>电子科大二队招新档案上线</b><span>11-25 · 跨校联训说明</span></li>
+              <li><b>东郊格斗积分榜更新</b><span>11-24 · 第 67 期结算</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="no-result" id="noResult">没有找到匹配的档案条目，试试“无畏契约”“高校联赛”“街霸”等具体词。</div>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="aside-col" aria-label="辅助信息">
+      <div class="aside-box">
+        <h3>本周热度榜</h3>
+        <ol class="rank-list">
+          <li><a class="t" href="#picks">锦城电竞青训队</a><span class="v">4.7</span></li>
+          <li><a class="t" href="#picks">天府枪线 CS2</a><span class="v">4.8</span></li>
+          <li><a class="t" href="#picks">熊猫突击</a><span class="v">4.5</span></li>
+          <li><a class="t" href="#picks">电子科大校队</a><span class="v">4.5</span></li>
+          <li><a class="t" href="#picks">东郊格斗周赛</a><span class="v">4.6</span></li>
+          <li><a class="t" href="#picks">蓉城玫瑰</a><span class="v">4.4</span></li>
+        </ol>
+      </div>
+      <div class="aside-box">
+        <h3>实时更新流</h3>
+        <ul class="update-flow">
+          <li>高校联赛决赛对阵确认<time>20 分钟前</time></li>
+          <li>女子邀请赛报名截止日公布<time>1 小时前</time></li>
+          <li>CS2 八强赛场地确定<time>3 小时前</time></li>
+          <li>街霸 6 周赛名额剩余 7 个<time>5 小时前</time></li>
+          <li>LOL 青训训练赛新增两场<time>昨天</time></li>
+        </ul>
+      </div>
+      <div class="aside-box">
+        <h3>场馆速查</h3>
+        <ul class="update-flow">
+          <li>天府电竞馆 · 高新区<time>赛事日 8 个 / 月</time></li>
+          <li>东郊记忆电竞空间<time>周四固定周赛</time></li>
+          <li>春熙路快闪赛场<time>不定期开放</time></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="foot" id="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 9.5 11 22l4.2-8.6L19.4 22 24.6 9.5" stroke="#2fd6c4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="26.4" cy="7.2" r="2.2" fill="#f5b544"/>
+              <path d="M5 25.6h22" stroke="#8a7bff" stroke-width="1.8" stroke-linecap="round" opacity=".85"/>
+            </svg>
+          </span>
+          <span><span class="name">777成电</span><span class="sub">CHENGDU ESPORTS</span></span>
+        </a>
+        <p>成都与川渝地区的电竞赛事、战队与选手档案库，记录赛程、赛果、名单变动与线下场馆信息。</p>
+      </div>
+      <div class="foot-col">
+        <h4>项目档案</h4>
+        <a href="#picks">英雄联盟</a>
+        <a href="#picks">无畏契约</a>
+        <a href="#picks">CS2</a>
+        <a href="#picks">王者荣耀</a>
+        <a href="#picks">格斗游戏</a>
+      </div>
+      <div class="foot-col">
+        <h4>赛事与观赛</h4>
+        <a href="#latest">今日更新</a>
+        <a href="#board">赛果榜单</a>
+        <a href="#guide">观赛路径</a>
+        <a href="#timeline">档案时间线</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#comments">社区评论</a>
+        <a href="#faq">常见问答</a>
+        <a href="#news">相关资讯</a>
+        <a href="#reco">延伸方向</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="disc">档案内容依据赛事主办方公告、队伍公开信息与社区投稿整理；赛程与名单以主办方最新公告为准。本站与各赛事主办方、俱乐部无官方隶属关系。</span>
+      <span>© 2026 777成电 · 成都电竞档案</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var btn = document.getElementById('qbtn');
+  var grid = document.getElementById('pickGrid');
+  var noResult = document.getElementById('noResult');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.g-card')) : [];
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function doSearch(){
+    var kw = norm(q.value);
+    if(!kw){
+      cards.forEach(function(c){ c.style.display=''; });
+      noResult.classList.remove('show');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var hay = norm(c.getAttribute('data-key') + ' ' + c.textContent);
+      var ok = hay.indexOf(kw) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    noResult.classList.toggle('show', hit === 0);
+    if(hit === 0){
+      var picks = document.getElementById('picks');
+      if(picks) picks.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+
+  if(btn && q){ btn.addEventListener('click', doSearch); }
+  if(q){
+    q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+    q.addEventListener('search', function(){ if(!q.value) doSearch(); });
+  }
+
+  var menuBtn = document.getElementById('menuBtn');
+  if(menuBtn){
+    menuBtn.addEventListener('click', function(){
+      var nav = document.querySelector('.nav');
+      if(!nav) return;
+      var open = nav.style.display === 'flex';
+      nav.style.display = open ? '' : 'flex';
+      nav.style.position = 'absolute';
+      nav.style.top = '100%';
+      nav.style.left = '0';
+      nav.style.right = '0';
+      nav.style.background = '#0c1220';
+      nav.style.borderBottom = '1px solid #26344f';
+      nav.style.padding = '10px 14px 14px';
+      nav.style.flexWrap = 'wrap';
+      nav.style.zIndex = '54';
+      menuBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  }
+})();
+</script>
+</body>
+  </html>
